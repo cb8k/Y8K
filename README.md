@@ -4,6 +4,8 @@
 
 **58 个视觉风格 + 配色体系 + 出图流程，一份可以直接喂给 AI 的审美标准。**
 
+> Y8K = 以公元 8000 年的视角，回看 2027 的流行风格。每个风格之上叠一层未来材质：全息箔、铬金属、轨道 HUD、空间计算面板、发光蓝——风格的标志元素保留，未来感拉满。
+
 ![风格](https://img.shields.io/badge/styles-58-ff5c8a) ![家族](https://img.shields.io/badge/families-8-7a5cff) ![趋势](https://img.shields.io/badge/trend-2027-00b8a9) ![License](https://img.shields.io/badge/license-MIT-blue)
 
 ---
