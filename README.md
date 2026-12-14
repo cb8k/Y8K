@@ -20,6 +20,15 @@ Y8K 是一套线上流行视觉风格的统筹库。它把散落在 Pinterest �
 
 它同时是 [Muse](https://muse.ai) 里生图的**默认审美标准**：生成图片、海报、封面、品牌视觉、UI 背景、社交图时，默认按 Y8K 选风格、定配色版式、写提示词；明确指定别的风格时除外。
 
+## 效果示例
+
+同一句「做一张海报」，选不同家族就是完全不同的世界——以下四张均由 Y8K 提示词直接生成，未做后期：
+
+| Soft Gradient 梦幻弥散渐变 | Underground Noise 地下噪点 | Kpop Trend Layout | Desktop Window Mockup / Cyber-Y2K |
+|---|---|---|---|
+| ![Soft Gradient](assets/soft-gradient.webp) | ![Underground Noise](assets/underground-noise.webp) | ![Kpop Trend](assets/kpop-trend.webp) | ![Y2K Desktop](assets/y2k-desktop.webp) |
+| 弥散光晕家族 | 拼贴/版式实验家族 | 韩系/Kpop 家族 | 数字/Y2K/赛博家族 |
+
 ## 为什么做这个
 
 AI 生图最大的问题不是画不出来，而是**审美平均化**——不给方向，模型就给你最常见的那张图。Y8K 的解法是把「审美」拆成可执行的选择：
@@ -120,6 +129,8 @@ Y8K/
 ## 参与
 
 欢迎提 Issue / PR：补充新风格（请附英文搜索词和特征描述）、修正配色、分享用 Y8K 出的图。新风格入选标准：线上可检索、有明确视觉特征、与现有家族不重复。
+
+如果 Y8K 帮你避开了「AI 平均脸」海报，点个 ⭐ Star 让更多人看到它；也欢迎把你用 Y8K 出的图发到 Issues 里展示。
 
 ## License
 
