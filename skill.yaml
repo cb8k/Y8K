@@ -1,0 +1,5 @@
+name: y8k
+title: Y8K 小众高级感审美体系
+description: Otto 在 Muse 生图的默认审美标准。生成/编辑图片、海报、封面、品牌视觉、UI 背景、社交图时默认按 Y8K 选风格、定配色版式并写提示词（58 个风格+配色体系），除非 Otto 明确指定别的风格或任务有固定视觉规范。
+category: Creative
+include_in_prompt: true
