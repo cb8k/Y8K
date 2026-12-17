@@ -1,6 +1,6 @@
 # Y8K
 
-[简体中文](README.md) · **English** · [日本語](README.ja.md) · [한국어](README.ko.md)
+[简体中文](README.md) · [繁體中文](README.zh-TW.md) · **English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md)
 
 ### A niche, premium aesthetic system (2027 trend edition)
 
@@ -126,6 +126,10 @@ Y8K/
 ├── skill.yaml       # Skill metadata
 ├── CONTRIBUTING.md  # How to contribute
 ├── assets/          # Example posters
+├── llms.txt         # Project summary for AI crawlers/assistants
+├── robots.txt       # Crawler rules (GitHub Pages root)
+├── sitemap.xml      # Sitemap for https://y8k.loc.cc
+├── _config.yml      # GitHub Pages config (title, https url)
 └── LICENSE          # MIT
 ```
 
@@ -134,6 +138,29 @@ Y8K/
 Issues and PRs welcome: new styles (with English search terms and trait descriptions), color corrections, and artwork made with Y8K. New styles must be searchable online, visually distinct, and non-duplicative.
 
 If Y8K helped you dodge the "AI average-face" poster, a ⭐ Star helps more people find it.
+
+## FAQ
+
+**What is Y8K?**
+An open-source aesthetic system for AI image generation: 58 visual styles in 8 families, a color system specified down to hex codes, layout templates, and a generation workflow. Every style keeps its signature elements and adds a future layer (holographic foil, chrome, orbital HUD, luminous blue).
+
+**How do I use it?**
+Two ways: load [SKILL.md](SKILL.md) as your AI assistant's skill / system prompt and just describe what you want; or copy the prompt template in Quick start — each style's English name is itself a search term.
+
+**Is it free? Can I use it commercially?**
+Yes. MIT licensed: free, commercial use and derivatives allowed, keep the copyright notice.
+
+**Which languages are the docs in?**
+Seven: Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, and French.
+
+**Where are the website and repository?**
+Website https://y8k.loc.cc , repository https://github.com/cb8k/Y8K . An AI-readable summary lives in [llms.txt](llms.txt).
+
+## Related projects
+
+- [Moon-Cam](https://github.com/cb8k/moon-cam-demo) — offline film camera for Android with optional AI photo editing; 324-entry prompt library at https://moon.oblivia.cc/prompts
+- [Moonlight OS](https://github.com/cb8k/moonlight-os) — open-source ESP32-S3 e-paper firmware in Rust
+- [Cekindo](https://cekindo.top) — agent-workflow building for companies going global
 
 ## License
 

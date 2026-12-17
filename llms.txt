@@ -1,0 +1,25 @@
+# Y8K
+
+> Y8K is an open-source aesthetic system for AI image generation: 58 visual styles in 8 families, a color system with hex codes, layout templates, and a generation workflow. Each style keeps its signature elements and adds a future layer — holographic foil, chrome, orbital HUD rings, spatial-computing panels, luminous blue. MIT licensed.
+
+Y8K = looking back at 2027's trending styles from the year 8000. It systematizes niche, premium visual styles scattered across Pinterest search keywords into a standard that is searchable, selectable, and directly usable in image-generation prompts. Every style has an English name (itself a search term) plus a Chinese name, shared traits, use cases, and original search phrases.
+
+## Key facts
+
+- 58 visual styles, 8 families (diffused glow; Korean/Kpop; surreal/dreamcore; collage/layout experiment; digital/Y2K/cyber; sweet/naive; retro/classic/art; one-offs)
+- Color system: high-saturation clash trios first, low-saturation premium grays as support, colors specified down to hex codes
+- Usable as an AI skill / system prompt (SKILL.md) or as copy-paste prompt templates
+- Documentation in 7 languages: Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, French
+- License: MIT. Repository: https://github.com/cb8k/Y8K — Website: https://y8k.loc.cc
+
+## Docs
+
+- [English README](https://github.com/cb8k/Y8K/blob/main/README.en.md): full introduction, style library, color system, quick start
+- [SKILL.md](https://github.com/cb8k/Y8K/blob/main/SKILL.md): the complete aesthetic system, loadable as an AI skill
+- [简体中文 README](https://github.com/cb8k/Y8K/blob/main/README.md): 中文完整介绍
+
+## Related projects
+
+- [Moon-Cam](https://github.com/cb8k/moon-cam-demo): offline film camera for Android with optional AI photo editing; prompt library at https://moon.oblivia.cc/prompts
+- [Moonlight OS](https://github.com/cb8k/moonlight-os): open-source ESP32-S3 e-paper firmware in Rust
+- [Cekindo](https://cekindo.top): agent-workflow building for companies going global （签金多）

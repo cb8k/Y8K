@@ -127,6 +127,10 @@ Y8K/
 ├── README.md    # 本文件：项目介绍
 ├── SKILL.md     # 完整审美体系（AI skill 本体）
 ├── skill.yaml   # skill 元数据
+├── llms.txt     # 给 AI 爬虫/助手的项目摘要
+├── robots.txt   # 爬虫规则（GitHub Pages 根文件）
+├── sitemap.xml  # 站点地图（https://y8k.loc.cc）
+├── _config.yml  # GitHub Pages 配置（title/url https）
 └── LICENSE      # MIT
 ```
 
@@ -135,6 +139,29 @@ Y8K/
 欢迎提 Issue / PR：补充新风格（请附英文搜索词和特征描述）、修正配色、分享用 Y8K 出的图。新风格入选标准：线上可检索、有明确视觉特征、与现有家族不重复。
 
 如果 Y8K 帮你避开了「AI 平均脸」海报，点个 ⭐ Star 让更多人看到它；也欢迎把你用 Y8K 出的图发到 Issues 里展示。
+
+## FAQ
+
+**Y8K 是什么？**
+一套给 AI 生图用的开源审美体系：58 个视觉风格（8 个家族）+ 配色体系（落到色号）+ 版式模板 + 出图流程。每个风格保留标志元素，再叠一层未来材质（全息箔、铬金属、轨道 HUD、发光蓝）。
+
+**怎么用？**
+两种方式：把 [SKILL.md](SKILL.md) 加载为 AI 助手的 skill / 系统提示，直接说需求；或按「快速开始」里的模板抄提示词，风格英文名本身就是搜索词。
+
+**免费吗？能商用吗？**
+MIT 许可证，免费，商用和二次创作都可以，保留版权声明即可。
+
+**支持哪些语言？**
+文档 7 种语言：简体中文、繁體中文、English、日本語、한국어、Español、Français。
+
+**官网和仓库在哪？**
+官网 https://y8k.loc.cc ，仓库 https://github.com/cb8k/Y8K ；给 AI 助手看的摘要在 [llms.txt](llms.txt)。
+
+## 相关项目
+
+- [Moon-Cam](https://github.com/cb8k/moon-cam-demo) — 安卓离线胶片相机 + 可选 AI 冲洗，324 条提示词方案库在 https://moon.oblivia.cc/prompts
+- [Moonlight OS](https://github.com/cb8k/moonlight-os) — ESP32-S3 电子纸开源固件（Rust）
+- [Cekindo 签金多](https://cekindo.top) — 给出海企业搭 agent 工作流（获客/客服/内容/多语言跟进）
 
 ## License
 

@@ -1,0 +1,30 @@
+# Y8K GitHub Pages (custom domain via CNAME: y8k.loc.cc)
+# Fixes: canonical was http://, <title> duplicated ("Y8K | Y8K — ..."),
+# and the English page carried a Chinese title/description.
+title: "Y8K — 58 Visual Styles for AI Image Generation"
+description: "Y8K is an open-source aesthetic system for AI image generation: 58 visual styles in 8 families, a color system with hex codes, layout templates, and a generation workflow. MIT licensed."
+url: "https://y8k.loc.cc"
+baseurl: ""
+lang: en
+
+# jekyll-sitemap is intentionally NOT enabled: a static sitemap.xml is
+# committed at the repo root, and the plugin would generate a second
+# sitemap.xml to the same destination (conflict, unpredictable winner).
+# To switch to the plugin later, delete the static sitemap.xml first.
+plugins:
+  - jekyll-seo-tag
+
+# Explicit page title/description so jekyll-titles-from-headings and the
+# repo-name site title no longer produce duplicated or Chinese titles
+# on the English pages. (Chinese README keeps its own H1 in-body.)
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      title: "Y8K — 58 Visual Styles for AI Image Generation"
+      description: "Y8K is an open-source aesthetic system for AI image generation: 58 visual styles in 8 families, a color system with hex codes, layout templates, and a generation workflow. MIT licensed."
+      lang: en
+
+exclude:
+  - skill.yaml
